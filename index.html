@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/styles/style.css">
+    <link rel="shortcut icon" href="src/img/favicon.ico" type="image/x-icon">
+    <title>Imagem | Cores</title>
+</head>
+<body>
+    <header>
+        <h1>DAN GERADOR</h1>
+        <p class="subtitle">GERADOR DE CORES ATRAVÉS DE IMAGENS</p>
+    </header>
+
+    <div class="drop-zone" id="drop-zone">
+        <input type="file" id="file-input" accept="image/*">
+        <p>ARRASTE E SOLTE UMA IMAGEM AQUI</p>
+        <p>OU CLIQUE PARA SELECIONAR</p>
+    </div>
+
+    <div id="loading-area" class="loading-animation" style="display: none;">
+        <div class="spinner"></div>
+        <span>ANALISANDO ESPECTRO CROMÁTICO...</span>
+    </div>
+
+    <div id="results-area" style="display: none;">
+        <div class="image-preview-container">
+            <img id="image-preview" src="#" alt="Preview da Imagem" style="display: none;">
+            <canvas id="image-canvas" style="display: none;"></canvas>
+            <p id="image-name" style="color: var(--primary-neon);"></p>
+        </div>
+
+        <div class="color-palette-container" id="color-palette"></div>
+        <p class="message">Clique em uma cor para copiar o HEX.</p>
+    </div>
+
+    <p id="error-message" class="message" style="display: none; color: var(--secondary-neon);"></p>
+
+    <footer>
+        <p>Daniel Fortes - 2025</p>
+        <p>&copy; Todos os Direitos Reservados</p>
+    </footer>
+
+    <script src="src/js/script.js"></script>
+</body>
+</html>
